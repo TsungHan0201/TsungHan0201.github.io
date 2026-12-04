@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吳宗翰 學術網站</title>
+<meta name="description" content="吳宗翰 Tsung-Han Wu｜國立臺灣大學社會工作學系博士候選人。研究社工人力發展與教育、組織與倡議、社會福利行政與政策。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal-everyday: a scholar's calling card, calm and confident
+   IDEA a coalition map: many organisations linked into one force (團體就是力量)
+   PICTURE a network of advocacy groups converging on one hub, drawn live
+   COLOUR deep indigo field, white ground, coral accent, lavender support
+   TYPE Noto Serif TC 900 for name/titles + Noto Sans TC for text
+   LAYOUT laptop: name left, network right in indigo band; phone: name, network, links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121326);--ink:light-dark(#17182b,#ecebfa);--mute:light-dark(#585a72,#a9a8c4);--line:light-dark(#e4e3ef,#2a2b48);--soft:light-dark(#f4f3fb,#1a1b33);--deep:#24266b;--lav:#c9c6ff;--coral:#ff6b4a;--coralt:light-dark(#d9452a,#ff8a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif;line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Noto Serif TC",serif;font-size:18px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:#e6e5ff}
+nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.12);outline:none}
+.hero{background:var(--deep);color:#fff;padding-top:clamp(24px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(24px,5vw,72px);align-items:center}.photo{margin:0;justify-self:end;width:100%}.photo img{display:block;width:100%;height:auto;aspect-ratio:10/11;object-position:45% 70%;object-fit:cover;border-radius:14px;box-shadow:0 0 0 5px rgba(201,198,255,.25)}
+.hero{padding-bottom:clamp(36px,5vw,64px)}.hero .txt{max-width:820px}
+.hero h1{font-size:clamp(44px,7vw,76px);font-weight:900;line-height:1.05}
+.hero .en{font-size:clamp(18px,2vw,22px);color:var(--lav);margin:8px 0 20px;letter-spacing:.01em}
+.hero .role{font-size:18px;margin:0 0 6px}
+.hero .role span{color:var(--lav)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px;padding:0;list-style:none}
+.tags li{border:1px solid rgba(201,198,255,.45);border-radius:999px;padding:4px 14px;font-size:14.5px;color:#eeeefe}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15.5px;border:0;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--coral);color:#1a0f2e}
+.btn.s{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+.fig{position:relative;min-height:420px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:600 13.5px "Noto Sans TC",sans-serif;paint-order:stroke;stroke:#24266b;stroke-width:4px}
+.cap{position:absolute;left:0;bottom:16px;font-size:13.5px;color:var(--lav);max-width:22em;line-height:1.5}
+section h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:28px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.lead{font-size:18px;margin:0 0 16px}
+.dl{margin:0;padding:0;list-style:none}
+.dl li{padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px}
+.dl.plain li{display:block}.dl li:last-child{border-bottom:1px solid var(--line)}
+.dl .k{color:var(--mute);font-size:14.5px;white-space:nowrap;padding-top:2px}
+h3{font-size:22px;margin:0 0 14px}
+.diss{background:var(--soft);border-radius:18px;padding:clamp(22px,3vw,36px);margin-top:36px}
+.diss svg{width:96px;height:96px}
+.diss small{color:var(--coralt);font-weight:700;font-size:14.5px}
+.diss h3{font-size:clamp(22px,2.6vw,30px);margin:0}
+.diss p{margin:0;color:var(--mute)}
+.ints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.int{border:1px solid var(--line);border-radius:14px;padding:22px}
+.int svg{width:44px;height:44px;margin-bottom:10px}
+.int h3{font-size:20px;margin:0}
+.int p{margin:0;color:var(--mute);font-size:15.5px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.pubs{list-style:none;margin:0;padding:0}
+.pub{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.pub .y{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:900;color:var(--coralt);line-height:1.1}
+.pub .t{font-weight:700;font-size:17px;line-height:1.55}
+.pub .m{color:var(--mute);font-size:15px;margin-top:4px}
+.pub .m i{font-style:normal;color:var(--ink)}
+.pub .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+.chip{font-size:13px;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.chip.c{background:color-mix(in srgb,var(--coral) 18%,transparent);color:var(--coralt)}
+.pub a.go{font-size:14px;font-weight:700;color:var(--coralt);text-decoration:none;padding:4px 0}
+.pub a.go:hover{text-decoration:underline}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{position:relative;padding:0 0 16px 22px;border-left:2px solid var(--line);margin-left:6px}
+.tl li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--deep)}
+:root[data-theme=dark] .tl li::before{border-color:var(--lav)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tl li::before{border-color:var(--lav)}}
+.tl b{display:block;font-weight:700}
+.tl span{color:var(--mute);font-size:15px}
+.alt{background:var(--soft)}
+footer{background:var(--deep);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+footer h2{font-size:clamp(30px,4vw,46px);margin-bottom:12px}
+footer p{color:#dcdbf7;margin:0 0 18px}
+.mail{font-size:clamp(18px,2.4vw,24px);font-weight:700;overflow-wrap:anywhere;color:#fff}
+.fine{font-size:13.5px;color:#b9b7e6;margin-top:28px;grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+#toast{display:inline-block;margin-left:10px;font-size:14px;color:var(--lav);min-height:1em}
+@media(max-width:900px){.grid2,footer .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,240px)}.fig{min-height:320px;order:2}.hero .txt{padding-bottom:0}.ints,.cols3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.photo img{aspect-ratio:1/1;border-radius:12px}.hero h1{font-size:44px}.tags li{font-size:14px}.btns .btn{flex:1;justify-content:center}section h2{font-size:28px;margin-bottom:20px}.dl li{grid-template-columns:minmax(0,1fr);gap:0}nav b{display:none}nav .wrap{min-height:52px}.pub{grid-template-columns:minmax(0,1fr);gap:4px}.pub .y{font-size:20px}.diss{grid-template-columns:minmax(0,1fr)}.diss svg{width:64px;height:64px}.fig{min-height:280px}.cap{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="主選單"><div class="wrap">
+  <b>吳宗翰 Tsung-Han Wu</b>
+  <div class="links"><a href="#about">關於</a><a href="#research">研究</a><a href="#pubs">著作</a><a href="#exp">經歷</a><a href="#contact">聯絡</a></div>
+</div></nav>
+
+<header class="hero band"><div class="wrap">
+  <div class="txt">
+    <h1>吳宗翰</h1>
+    <div class="en">Tsung-Han Wu, PhD Candidate</div>
+    <p class="role">國立臺灣大學社會工作學系 <span>博士候選人</span></p>
+    <ul class="tags"><li>社工人力發展與教育</li><li>組織與倡議</li><li>社會福利行政與政策</li><li>保護性社會工作</li></ul>
+    <div class="btns"><a class="btn p" href="#pubs">瀏覽著作</a><a class="btn s" href="#contact">聯絡我</a></div>
+  </div>
+  <figure class="photo"><img src="photo.jpg" alt="吳宗翰身著學位服的照片" width="1000" height="1100"></figure>
+</div></header>
+
+<section id="about" class="band"><div class="wrap grid2">
+  <div>
+    <h2>關於我</h2>
+    <p class="lead">我是一位同時站在第一線與研究現場的社會工作者。</p>
+    <p>研究關注社會工作者作為「勞動者」與「倡議者」的雙重身分：社工人力如何被培育與留任、社工工會與民間團體如何組織起來，以及這些集體行動如何影響社會福利行政與政策。</p>
+    <p>在實務工作上，同時為家防中心公職社會工作師，工作範疇涵蓋兒少保護、性侵害與性剝削保護及人口販運防制，關注實務處遇決策、方案設計與政策推動。</p>
+  </div>
+  <div>
+    <h3>學歷</h3>
+    <ul class="dl">
+      <li><span class="k">博士候選人</span><span>國立臺灣大學 社會工作學系</span></li>
+      <li><span class="k">訪問學者</span><span>美國伊利諾大學香檳分校（UIUC）社會工作學院</span></li>
+      <li><span class="k">碩士</span><span>國立政治大學 社會工作研究所</span></li>
+      <li><span class="k">學士</span><span>東海大學 社會工作學系</span></li>
+    </ul>
+    <h3 style="margin-top:28px">證照</h3>
+    <ul class="dl plain">
+      <li>社會工作師</li>
+      <li>家庭教育專業人員資格證</li>
+      <li>政府採購人員基礎訓練及格證</li>
+      <li>探索教育執行訓練員證</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="research" class="band alt"><div class="wrap">
+  <h2>研究興趣</h2>
+  <div class="ints">
+    <div class="int"><h3>社工人力發展與教育</h3></div>
+    <div class="int"><h3>組織與倡議</h3></div>
+    <div class="int"><h3>社會福利行政與政策</h3></div>
+  </div>
+</div></section>
+
+<section id="pubs" class="band"><div class="wrap">
+  <h2>著作發表</h2>
+  <div class="tabs" role="group" aria-label="篩選著作類型">
+    <button id="f-all" data-f="all" aria-pressed="true">全部</button>
+    <button id="f-j" data-f="j" aria-pressed="false">期刊論文</button>
+    <button id="f-c" data-f="c" aria-pressed="false">研討會論文</button>
+  </div>
+  <ul class="pubs" id="publist"></ul>
+  <p style="color:var(--mute);font-size:14px;margin-top:14px">* 為通訊作者</p>
+</div></section>
+
+<section id="exp" class="band alt"><div class="wrap">
+  <h2>經歷</h2>
+  <div class="cols3">
+    <div><h3>研究經歷</h3><ul class="tl" id="tl-r"></ul></div>
+    <div><h3>工作經歷</h3><ul class="tl" id="tl-w"></ul></div>
+    <div><h3>社會服務</h3><ul class="tl" id="tl-s"></ul></div>
+  </div>
+</div></section>
+
+<footer id="contact" class="band"><div class="wrap">
+  <div>
+    <h2>歡迎交流</h2>
+    <p>研究合作、演講邀約、社工教育與倡議議題，歡迎來信。</p>
+    <a class="mail" href="mailto:d09330001@ntu.edu.tw">d09330001@ntu.edu.tw</a>
+  </div>
+  <div class="btns" style="justify-content:flex-start"><button class="btn p" id="copy" type="button">複製 Email</button><span id="toast" aria-live="polite"></span></div>
+  <div class="fine">© 吳宗翰 Tsung-Han Wu · 國立臺灣大學社會工作學系</div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pubs=[
+ {k:'j',y:2025,a:'陳淑芬、吳宗翰*',t:'創傷知情概念應用於寄養家庭照顧受家內性侵兒少之策略―來自實務工作者的視角',v:'社區發展季刊，191，356-372',u:'https://cdj.sfaa.gov.tw/Journal/Content?gno=13305'},
+ {k:'j',y:2024,a:'吳宗翰',t:'如何行動？社工工會於勞資爭議中的策略與挑戰',v:'臺灣社會福利學刊，20(1)，51-98',u:'https://tjsw.welfaretaiwan.org/2024%EF%BC%8C20%E5%8D%B71%E6%9C%9F/'},
+ {k:'j',y:2021,a:'張銘芳、吳宗翰、傅從喜',t:'影響長照相關科系學生進入長照服務之因素探討',v:'老年學研究，5，74-102',u:'https://tag.org.tw/GoWeb2/include/index.php?Page=4-1&news04-1=43539523769893bcb45e4f'},
+ {k:'j',y:2021,a:'陳碧蓮、吳宗翰*',t:'老校地再活化：中介教育與長青快樂學堂的前瞻性整合服務觀點',v:'社區發展季刊，176，236-251',u:'https://cdj.sfaa.gov.tw/Journal/Content?gno=9369'},
+ {k:'j',y:2019,a:'吳宗翰',t:'實習要不要？從實證研究淺談社工研究所實習之必要性',v:'社區發展季刊，168，343-352',u:''},
+ {k:'c',y:2026,a:'林宥芯、吳宗翰',t:'讓社工不只是撐下去：從情緒耗損走向專業韌性的可能',v:'2026年臺灣社會工作專業人員協會年會暨「跨越世代・連結未來：社會工作的韌性、創新與團結」研討會。台北：張榮發基金會'},
+ {k:'c',y:2021,a:'張銘芳、吳宗翰、許家嘉、傅從喜',t:'影響長照相關科系學生進入長照服務之因素探討',v:'2021台灣老人學學會年會暨學術研討會「迎接超高齡社會：機會與挑戰」。台北：國立臺灣大學'},
+ {k:'c',y:2021,a:'吳宗翰',t:'非營利勞動產業之勞動三權困境與突破：以我國社工工會經驗為例',v:'2021年五一勞動論壇與三校勞動關係學術研討會。台北：國立政治大學'},
+ {k:'c',y:2020,a:'吳宗翰',t:'社工工會於勞資爭議行動經驗初探',v:'2020年第十六屆社會工作相關學門博碩士論文發表會。屏東：美和科技大學'},
+ {k:'c',y:2019,a:'Wu, T.-H.',t:'The meaning of social work education for social work students in Taiwan',v:'第3回アジア進歩のソーシャルワークフォーラム2019。日本京都：大谷大学'},
+ {k:'c',y:2019,a:'吳宗翰、羅于涵',t:'開啟社工師生的相遇、靠近、理解和共融：研究所之社工實習與社工核心能力之分析',v:'2019年社工專協年會暨研討會「與他者相遇：靠近、理解、共融的社會工作」。台中：東海大學'},
+ {k:'c',y:2018,a:'Wu, T.-H., & Chen, B.-L.',t:'Greet the generation fusion: The preliminary study on integrating alternative education and senior citizen institute in Taiwan',v:'15th World Congress on Long Term Care in Chinese Communities (oral presentation). Hong Kong: The Hong Kong Polytechnic University'},
+ {k:'c',y:2018,a:'郭志南、吳宗翰、許博軒',t:'新世代有話想說：我們的社會工作專業可不可以有點不一樣—實習生眼中的社工工會',v:'2018台灣社會研究學會年會「你解殖/資了嗎？全盤解析新自由主義國家」。新竹：交通大學'}
+];
+const list=document.getElementById('publist');
+const render=f=>{
+ const rows=pubs.filter(p=>f==='all'||p.k===f).sort((a,b)=>b.y-a.y);
+ list.innerHTML=rows.map(p=>`<li class="pub"><div class="y">${esc(p.y)}</div><div><div class="t">${esc(p.t)}</div><div class="m">${esc(p.a)}｜<i>${esc(p.v)}</i></div><div class="row"><span class="chip ${p.k==='j'?'c':''}">${p.k==='j'?'期刊論文':'研討會論文'}</span>${p.u?`<a class="go" href="${esc(p.u)}" target="_blank" rel="noopener">全文連結 →</a>`:''}</div></div></li>`).join('');
+};
+render('all');
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+ render(b.dataset.f);
+}));
+const tl=(id,arr)=>{document.getElementById(id).innerHTML=arr.map(([b,s])=>`<li><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join('')};
+tl('tl-r',[
+ ['博士生研究助理','教育部大專校院人文與社會科學領域標竿計畫「風險時代的全球流動與社會韌性」'],
+ ['研究助理','國立政治大學社工所 呂寶靜教授《社會工作與台灣社會》專書撰寫計畫'],
+ ['兼職研究員助理','兒童福利聯盟基金會「108年度台北市托嬰中心評鑑」計畫'],
+ ['研究參與','臺北市社會工作人員職業工會「2018台灣社工工作服務產業勞動權益調查」']
+]);
+tl('tl-w',[
+ ['公職社會工作師','彰化縣政府社會處保護服務科（兒少保護組、性侵害防治組）'],
+ ['秘書','臺北市社會工作人員職業工會'],
+ ['約聘人員','臺中市政府教育局學生事務室'],
+ ['執行訓練員','救國團探索教育中心']
+]);
+tl('tl-s',[
+ ['理事','社團法人台灣公務革新力量聯盟'],
+ ['監事','社團法人臺灣兒少玩心教育協會'],
+ ['審議觀察員／青諮觀察員','教育部青年發展署'],
+ ['青年委員／青年代表','臺中市政府青年事務諮詢委員會、青年事務審議會'],
+ ['組長','社團法人台灣世界志工協會'],
+ ['研究所甄試顧問（社會社工）','高點教育出版集團'],
+ ['社團顧問','東海大學國際服務學習團']
+]);
+document.getElementById('copy').addEventListener('click',async()=>{
+ const t=document.getElementById('toast');
+ try{await navigator.clipboard.writeText('d09330001@ntu.edu.tw');t.textContent='已複製'}catch(e){t.textContent='請手動複製上方地址'}
+});
+}
+</script>
+</body>
+</html>
